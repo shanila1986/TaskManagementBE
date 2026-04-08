@@ -1,0 +1,6 @@
+@Softone.TaskManagement_HostAddress = http://localhost:5027
+
+GET {{Softone.TaskManagement_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

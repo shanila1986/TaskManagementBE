@@ -1,0 +1,12 @@
+D:\other works\softone\backend\Softone.TaskManagement.Models\bin\Debug\net8.0\Softone.TaskManagement.Models.deps.json
+D:\other works\softone\backend\Softone.TaskManagement.Models\bin\Debug\net8.0\Softone.TaskManagement.Models.dll
+D:\other works\softone\backend\Softone.TaskManagement.Models\bin\Debug\net8.0\Softone.TaskManagement.Models.pdb
+D:\other works\softone\backend\Softone.TaskManagement.Models\obj\Debug\net8.0\Softone.TaskManagement.Models.GeneratedMSBuildEditorConfig.editorconfig
+D:\other works\softone\backend\Softone.TaskManagement.Models\obj\Debug\net8.0\Softone.TaskManagement.Models.AssemblyInfoInputs.cache
+D:\other works\softone\backend\Softone.TaskManagement.Models\obj\Debug\net8.0\Softone.TaskManagement.Models.AssemblyInfo.cs
+D:\other works\softone\backend\Softone.TaskManagement.Models\obj\Debug\net8.0\Softone.TaskManagement.Models.csproj.CoreCompileInputs.cache
+D:\other works\softone\backend\Softone.TaskManagement.Models\obj\Debug\net8.0\Softone.TaskManagement.Models.sourcelink.json
+D:\other works\softone\backend\Softone.TaskManagement.Models\obj\Debug\net8.0\Softone.TaskManagement.Models.dll
+D:\other works\softone\backend\Softone.TaskManagement.Models\obj\Debug\net8.0\refint\Softone.TaskManagement.Models.dll
+D:\other works\softone\backend\Softone.TaskManagement.Models\obj\Debug\net8.0\Softone.TaskManagement.Models.pdb
+D:\other works\softone\backend\Softone.TaskManagement.Models\obj\Debug\net8.0\ref\Softone.TaskManagement.Models.dll

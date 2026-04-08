@@ -1,0 +1,308 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\other works\\softone\\backend\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{2EA36A2B-F1E9-6584-B218-8F42D57C403E}|Softone.TaskManagement\\Softone.TaskManagement.csproj|d:\\other works\\softone\\backend\\softone.taskmanagement\\controllers\\taskscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2EA36A2B-F1E9-6584-B218-8F42D57C403E}|Softone.TaskManagement\\Softone.TaskManagement.csproj|solutionrelative:softone.taskmanagement\\controllers\\taskscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2EA36A2B-F1E9-6584-B218-8F42D57C403E}|Softone.TaskManagement\\Softone.TaskManagement.csproj|d:\\other works\\softone\\backend\\softone.taskmanagement\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2EA36A2B-F1E9-6584-B218-8F42D57C403E}|Softone.TaskManagement\\Softone.TaskManagement.csproj|solutionrelative:softone.taskmanagement\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2EA36A2B-F1E9-6584-B218-8F42D57C403E}|Softone.TaskManagement\\Softone.TaskManagement.csproj|d:\\other works\\softone\\backend\\softone.taskmanagement\\middlewares\\basicauthmiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2EA36A2B-F1E9-6584-B218-8F42D57C403E}|Softone.TaskManagement\\Softone.TaskManagement.csproj|solutionrelative:softone.taskmanagement\\middlewares\\basicauthmiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\shanilad\\.nuget\\packages\\microsoft.extensions.configuration.abstractions\\11.0.0-preview.1.26104.118\\buildTransitive\\netcoreapp2.0\\Microsoft.Extensions.Configuration.Abstractions.targets||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3CC1DBA0-5300-004C-D272-404827BFAD9E}|Softone.TaskManagement.Services\\Softone.TaskManagement.Services.csproj|d:\\other works\\softone\\backend\\softone.taskmanagement.services\\taskmanagementsystem\\taskservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3CC1DBA0-5300-004C-D272-404827BFAD9E}|Softone.TaskManagement.Services\\Softone.TaskManagement.Services.csproj|solutionrelative:softone.taskmanagement.services\\taskmanagementsystem\\taskservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6A9BFBB7-06B1-5AE8-53F7-5BD0CBF4CD3D}|Softone.TaskManagement.DataAccess\\Softone.TaskManagement.DataAccess.csproj|d:\\other works\\softone\\backend\\softone.taskmanagement.dataaccess\\taskrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6A9BFBB7-06B1-5AE8-53F7-5BD0CBF4CD3D}|Softone.TaskManagement.DataAccess\\Softone.TaskManagement.DataAccess.csproj|solutionrelative:softone.taskmanagement.dataaccess\\taskrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6A9BFBB7-06B1-5AE8-53F7-5BD0CBF4CD3D}|Softone.TaskManagement.DataAccess\\Softone.TaskManagement.DataAccess.csproj|d:\\other works\\softone\\backend\\softone.taskmanagement.dataaccess\\itaskrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6A9BFBB7-06B1-5AE8-53F7-5BD0CBF4CD3D}|Softone.TaskManagement.DataAccess\\Softone.TaskManagement.DataAccess.csproj|solutionrelative:softone.taskmanagement.dataaccess\\itaskrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3CC1DBA0-5300-004C-D272-404827BFAD9E}|Softone.TaskManagement.Services\\Softone.TaskManagement.Services.csproj|d:\\other works\\softone\\backend\\softone.taskmanagement.services\\taskmanagementsystem\\itaskservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3CC1DBA0-5300-004C-D272-404827BFAD9E}|Softone.TaskManagement.Services\\Softone.TaskManagement.Services.csproj|solutionrelative:softone.taskmanagement.services\\taskmanagementsystem\\itaskservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2EA36A2B-F1E9-6584-B218-8F42D57C403E}|Softone.TaskManagement\\Softone.TaskManagement.csproj|d:\\other works\\softone\\backend\\softone.taskmanagement\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{2EA36A2B-F1E9-6584-B218-8F42D57C403E}|Softone.TaskManagement\\Softone.TaskManagement.csproj|solutionrelative:softone.taskmanagement\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6A9BFBB7-06B1-5AE8-53F7-5BD0CBF4CD3D}|Softone.TaskManagement.DataAccess\\Softone.TaskManagement.DataAccess.csproj|d:\\other works\\softone\\backend\\softone.taskmanagement.dataaccess\\taskmanagementdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6A9BFBB7-06B1-5AE8-53F7-5BD0CBF4CD3D}|Softone.TaskManagement.DataAccess\\Softone.TaskManagement.DataAccess.csproj|solutionrelative:softone.taskmanagement.dataaccess\\taskmanagementdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{443F3122-ED67-2430-EBED-D33F9D419557}|Softone.TaskManagement.Models\\Softone.TaskManagement.Models.csproj|d:\\other works\\softone\\backend\\softone.taskmanagement.models\\taskentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{443F3122-ED67-2430-EBED-D33F9D419557}|Softone.TaskManagement.Models\\Softone.TaskManagement.Models.csproj|solutionrelative:softone.taskmanagement.models\\taskentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3CC1DBA0-5300-004C-D272-404827BFAD9E}|Softone.TaskManagement.Services\\Softone.TaskManagement.Services.csproj|d:\\other works\\softone\\backend\\softone.taskmanagement.services\\mapping\\taskmappingprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3CC1DBA0-5300-004C-D272-404827BFAD9E}|Softone.TaskManagement.Services\\Softone.TaskManagement.Services.csproj|solutionrelative:softone.taskmanagement.services\\mapping\\taskmappingprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6A9BFBB7-06B1-5AE8-53F7-5BD0CBF4CD3D}|Softone.TaskManagement.DataAccess\\Softone.TaskManagement.DataAccess.csproj|d:\\other works\\softone\\backend\\softone.taskmanagement.dataaccess\\softone.taskmanagement.dataaccess.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{6A9BFBB7-06B1-5AE8-53F7-5BD0CBF4CD3D}|Softone.TaskManagement.DataAccess\\Softone.TaskManagement.DataAccess.csproj|solutionrelative:softone.taskmanagement.dataaccess\\softone.taskmanagement.dataaccess.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2EA36A2B-F1E9-6584-B218-8F42D57C403E}|Softone.TaskManagement\\Softone.TaskManagement.csproj|d:\\other works\\softone\\backend\\softone.taskmanagement\\softone.taskmanagement.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{2EA36A2B-F1E9-6584-B218-8F42D57C403E}|Softone.TaskManagement\\Softone.TaskManagement.csproj|solutionrelative:softone.taskmanagement\\softone.taskmanagement.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3CC1DBA0-5300-004C-D272-404827BFAD9E}|Softone.TaskManagement.Services\\Softone.TaskManagement.Services.csproj|d:\\other works\\softone\\backend\\softone.taskmanagement.services\\models\\taskresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3CC1DBA0-5300-004C-D272-404827BFAD9E}|Softone.TaskManagement.Services\\Softone.TaskManagement.Services.csproj|solutionrelative:softone.taskmanagement.services\\models\\taskresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3CC1DBA0-5300-004C-D272-404827BFAD9E}|Softone.TaskManagement.Services\\Softone.TaskManagement.Services.csproj|d:\\other works\\softone\\backend\\softone.taskmanagement.services\\models\\taskcreatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3CC1DBA0-5300-004C-D272-404827BFAD9E}|Softone.TaskManagement.Services\\Softone.TaskManagement.Services.csproj|solutionrelative:softone.taskmanagement.services\\models\\taskcreatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3CC1DBA0-5300-004C-D272-404827BFAD9E}|Softone.TaskManagement.Services\\Softone.TaskManagement.Services.csproj|d:\\other works\\softone\\backend\\softone.taskmanagement.services\\models\\taskupdatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3CC1DBA0-5300-004C-D272-404827BFAD9E}|Softone.TaskManagement.Services\\Softone.TaskManagement.Services.csproj|solutionrelative:softone.taskmanagement.services\\models\\taskupdatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3CC1DBA0-5300-004C-D272-404827BFAD9E}|Softone.TaskManagement.Services\\Softone.TaskManagement.Services.csproj|d:\\other works\\softone\\backend\\softone.taskmanagement.services\\softone.taskmanagement.services.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{3CC1DBA0-5300-004C-D272-404827BFAD9E}|Softone.TaskManagement.Services\\Softone.TaskManagement.Services.csproj|solutionrelative:softone.taskmanagement.services\\softone.taskmanagement.services.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\other works\\softone\\backend\\Softone.TaskManagement\\Program.cs",
+              "RelativeDocumentMoniker": "Softone.TaskManagement\\Program.cs",
+              "ToolTip": "D:\\other works\\softone\\backend\\Softone.TaskManagement\\Program.cs",
+              "RelativeToolTip": "Softone.TaskManagement\\Program.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAABAAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-20T10:28:46.891Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ITaskRepository.cs",
+              "DocumentMoniker": "D:\\other works\\softone\\backend\\Softone.TaskManagement.DataAccess\\ITaskRepository.cs",
+              "RelativeDocumentMoniker": "Softone.TaskManagement.DataAccess\\ITaskRepository.cs",
+              "ToolTip": "D:\\other works\\softone\\backend\\Softone.TaskManagement.DataAccess\\ITaskRepository.cs",
+              "RelativeToolTip": "Softone.TaskManagement.DataAccess\\ITaskRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-20T08:57:51.01Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "TaskRepository.cs",
+              "DocumentMoniker": "D:\\other works\\softone\\backend\\Softone.TaskManagement.DataAccess\\TaskRepository.cs",
+              "RelativeDocumentMoniker": "Softone.TaskManagement.DataAccess\\TaskRepository.cs",
+              "ToolTip": "D:\\other works\\softone\\backend\\Softone.TaskManagement.DataAccess\\TaskRepository.cs",
+              "RelativeToolTip": "Softone.TaskManagement.DataAccess\\TaskRepository.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAQwAoAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-20T09:01:59.963Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ITaskService.cs",
+              "DocumentMoniker": "D:\\other works\\softone\\backend\\Softone.TaskManagement.Services\\TaskManagementSystem\\ITaskService.cs",
+              "RelativeDocumentMoniker": "Softone.TaskManagement.Services\\TaskManagementSystem\\ITaskService.cs",
+              "ToolTip": "D:\\other works\\softone\\backend\\Softone.TaskManagement.Services\\TaskManagementSystem\\ITaskService.cs",
+              "RelativeToolTip": "Softone.TaskManagement.Services\\TaskManagementSystem\\ITaskService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwBAAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-20T06:30:15.068Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "BasicAuthMiddleware.cs",
+              "DocumentMoniker": "D:\\other works\\softone\\backend\\Softone.TaskManagement\\Middlewares\\BasicAuthMiddleware.cs",
+              "RelativeDocumentMoniker": "Softone.TaskManagement\\Middlewares\\BasicAuthMiddleware.cs",
+              "ToolTip": "D:\\other works\\softone\\backend\\Softone.TaskManagement\\Middlewares\\BasicAuthMiddleware.cs",
+              "RelativeToolTip": "Softone.TaskManagement\\Middlewares\\BasicAuthMiddleware.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-23T06:22:01.564Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "TasksController.cs",
+              "DocumentMoniker": "D:\\other works\\softone\\backend\\Softone.TaskManagement\\Controllers\\TasksController.cs",
+              "RelativeDocumentMoniker": "Softone.TaskManagement\\Controllers\\TasksController.cs",
+              "ToolTip": "D:\\other works\\softone\\backend\\Softone.TaskManagement\\Controllers\\TasksController.cs",
+              "RelativeToolTip": "Softone.TaskManagement\\Controllers\\TasksController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACMAAABCAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-20T06:18:01.51Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Microsoft.Extensions.Configuration.Abstractions.targets",
+              "DocumentMoniker": "C:\\Users\\shanilad\\.nuget\\packages\\microsoft.extensions.configuration.abstractions\\11.0.0-preview.1.26104.118\\buildTransitive\\netcoreapp2.0\\Microsoft.Extensions.Configuration.Abstractions.targets",
+              "ToolTip": "C:\\Users\\shanilad\\.nuget\\packages\\microsoft.extensions.configuration.abstractions\\11.0.0-preview.1.26104.118\\buildTransitive\\netcoreapp2.0\\Microsoft.Extensions.Configuration.Abstractions.targets",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003801|",
+              "WhenOpened": "2026-04-03T18:04:53.764Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "TaskService.cs",
+              "DocumentMoniker": "D:\\other works\\softone\\backend\\Softone.TaskManagement.Services\\TaskManagementSystem\\TaskService.cs",
+              "RelativeDocumentMoniker": "Softone.TaskManagement.Services\\TaskManagementSystem\\TaskService.cs",
+              "ToolTip": "D:\\other works\\softone\\backend\\Softone.TaskManagement.Services\\TaskManagementSystem\\TaskService.cs",
+              "RelativeToolTip": "Softone.TaskManagement.Services\\TaskManagementSystem\\TaskService.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAsAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-20T06:37:40.404Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\other works\\softone\\backend\\Softone.TaskManagement\\appsettings.json",
+              "RelativeDocumentMoniker": "Softone.TaskManagement\\appsettings.json",
+              "ToolTip": "D:\\other works\\softone\\backend\\Softone.TaskManagement\\appsettings.json",
+              "RelativeToolTip": "Softone.TaskManagement\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-02-20T11:22:28.639Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "TaskEntity.cs",
+              "DocumentMoniker": "D:\\other works\\softone\\backend\\Softone.TaskManagement.Models\\TaskEntity.cs",
+              "RelativeDocumentMoniker": "Softone.TaskManagement.Models\\TaskEntity.cs",
+              "ToolTip": "D:\\other works\\softone\\backend\\Softone.TaskManagement.Models\\TaskEntity.cs",
+              "RelativeToolTip": "Softone.TaskManagement.Models\\TaskEntity.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAACEAAAA/AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-20T06:28:15.344Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "TaskManagementDbContext.cs",
+              "DocumentMoniker": "D:\\other works\\softone\\backend\\Softone.TaskManagement.DataAccess\\TaskManagementDbContext.cs",
+              "RelativeDocumentMoniker": "Softone.TaskManagement.DataAccess\\TaskManagementDbContext.cs",
+              "ToolTip": "D:\\other works\\softone\\backend\\Softone.TaskManagement.DataAccess\\TaskManagementDbContext.cs",
+              "RelativeToolTip": "Softone.TaskManagement.DataAccess\\TaskManagementDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-20T07:38:55.735Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "TaskMappingProfile.cs",
+              "DocumentMoniker": "D:\\other works\\softone\\backend\\Softone.TaskManagement.Services\\Mapping\\TaskMappingProfile.cs",
+              "RelativeDocumentMoniker": "Softone.TaskManagement.Services\\Mapping\\TaskMappingProfile.cs",
+              "ToolTip": "D:\\other works\\softone\\backend\\Softone.TaskManagement.Services\\Mapping\\TaskMappingProfile.cs",
+              "RelativeToolTip": "Softone.TaskManagement.Services\\Mapping\\TaskMappingProfile.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAABkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-21T17:44:30.513Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Softone.TaskManagement.csproj",
+              "DocumentMoniker": "D:\\other works\\softone\\backend\\Softone.TaskManagement\\Softone.TaskManagement.csproj",
+              "RelativeDocumentMoniker": "Softone.TaskManagement\\Softone.TaskManagement.csproj",
+              "ToolTip": "D:\\other works\\softone\\backend\\Softone.TaskManagement\\Softone.TaskManagement.csproj",
+              "RelativeToolTip": "Softone.TaskManagement\\Softone.TaskManagement.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-02-20T09:17:44.174Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Softone.TaskManagement.DataAccess.csproj",
+              "DocumentMoniker": "D:\\other works\\softone\\backend\\Softone.TaskManagement.DataAccess\\Softone.TaskManagement.DataAccess.csproj",
+              "RelativeDocumentMoniker": "Softone.TaskManagement.DataAccess\\Softone.TaskManagement.DataAccess.csproj",
+              "ToolTip": "D:\\other works\\softone\\backend\\Softone.TaskManagement.DataAccess\\Softone.TaskManagement.DataAccess.csproj",
+              "RelativeToolTip": "Softone.TaskManagement.DataAccess\\Softone.TaskManagement.DataAccess.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-02-20T09:17:48.278Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "TaskResponseDto.cs",
+              "DocumentMoniker": "D:\\other works\\softone\\backend\\Softone.TaskManagement.Services\\Models\\TaskResponseDto.cs",
+              "RelativeDocumentMoniker": "Softone.TaskManagement.Services\\Models\\TaskResponseDto.cs",
+              "ToolTip": "D:\\other works\\softone\\backend\\Softone.TaskManagement.Services\\Models\\TaskResponseDto.cs",
+              "RelativeToolTip": "Softone.TaskManagement.Services\\Models\\TaskResponseDto.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAuwBAAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-20T06:34:47.951Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "TaskCreateDto.cs",
+              "DocumentMoniker": "D:\\other works\\softone\\backend\\Softone.TaskManagement.Services\\Models\\TaskCreateDto.cs",
+              "RelativeDocumentMoniker": "Softone.TaskManagement.Services\\Models\\TaskCreateDto.cs",
+              "ToolTip": "D:\\other works\\softone\\backend\\Softone.TaskManagement.Services\\Models\\TaskCreateDto.cs",
+              "RelativeToolTip": "Softone.TaskManagement.Services\\Models\\TaskCreateDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwBEAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-20T06:33:36.032Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "TaskUpdateDto.cs",
+              "DocumentMoniker": "D:\\other works\\softone\\backend\\Softone.TaskManagement.Services\\Models\\TaskUpdateDto.cs",
+              "RelativeDocumentMoniker": "Softone.TaskManagement.Services\\Models\\TaskUpdateDto.cs",
+              "ToolTip": "D:\\other works\\softone\\backend\\Softone.TaskManagement.Services\\Models\\TaskUpdateDto.cs",
+              "RelativeToolTip": "Softone.TaskManagement.Services\\Models\\TaskUpdateDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAIBZwBMAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-21T17:02:15.522Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Softone.TaskManagement.Services.csproj",
+              "DocumentMoniker": "D:\\other works\\softone\\backend\\Softone.TaskManagement.Services\\Softone.TaskManagement.Services.csproj",
+              "RelativeDocumentMoniker": "Softone.TaskManagement.Services\\Softone.TaskManagement.Services.csproj",
+              "ToolTip": "D:\\other works\\softone\\backend\\Softone.TaskManagement.Services\\Softone.TaskManagement.Services.csproj",
+              "RelativeToolTip": "Softone.TaskManagement.Services\\Softone.TaskManagement.Services.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-02-20T09:17:48.225Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

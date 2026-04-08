@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="D:/other works/softone/backend/Softone.TaskManagement.DataAccess/Softone.TaskManagement.DataAccess.csproj" />
+  <Project Path="D:/other works/softone/backend/Softone.TaskManagement.Models/Softone.TaskManagement.Models.csproj" />
+  <Project Path="D:/other works/softone/backend/Softone.TaskManagement.Services/Softone.TaskManagement.Services.csproj" />
+  <Project Path="D:/other works/softone/backend/Softone.TaskManagement/Softone.TaskManagement.csproj" />
+</Solution>
